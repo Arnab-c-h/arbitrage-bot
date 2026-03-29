@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-03-29T16:49:19.335650",
+  "total_iterations": 50,
+  "survival_criteria": {
+    "min_net_pnl": -5000,
+    "min_sharpe": 0.5,
+    "min_trades": 5,
+    "min_profit_factor": 0.8,
+    "max_drawdown_pct": 50.0
+  },
+  "survivors": [
+    {
+      "strategy_id": "iter0009_NIFTY50_NIFTY_HEALTHCARE_15minute_lb180_ez3.0_xz0.5",
+      "timestamp": "2026-03-29T16:48:47.807534",
+      "config": {
+        "symbol_a": "NIFTY50",
+        "symbol_b": "NIFTY_HEALTHCARE",
+        "lookback": 180,
+        "entry_z": 3.0,
+        "exit_z": 0.5,
+        "stop_z": 4.0,
+        "quantity_a": 75,
+        "quantity_b": 50,
+        "cooldown_bars": 20,
+        "segment": "FUTURES",
+        "timeframe": "15minute"
+      },
+      "metrics": {
+        "strategy": "PairsMR_NIFTY50_NIFTY_HEALTHCARE",
+        "total_trades": 36,
+        "win_rate": 0.5,
+        "gross_pnl": 13057.25,
+        "total_fees": 9357.58,
+        "net_pnl": 3699.67,
+        "max_drawdown": 19249.81,
+        "sharpe_ratio": 0.6152,
+        "profit_factor": 1.0522,
+        "avg_holding_seconds": 27050.0
+      },
+      "diagnostics": {
+        "name": "PairsMR_NIFTY50_NIFTY_HEALTHCARE",
+        "position": 0,
+        "last_z": -1.7723,
+        "last_hedge": 1.121608,
+        "bars_processed": 9218,
+        "signals_generated": 18,
+        "entries": 18,
+        "exits": 18,
+        "spread_history_len": 9039
+      },
+      "data_window": {
+        "start": "2024-01-01T00:00:00",
+        "end": "2025-06-30T00:00:00"
+      }
+    }
+  ],
+  "stats": {
+    "total_iterations": 50,
+    "survived": 1,
+    "killed": 49,
+    "skipped_no_data": 0,
+    "skipped_no_trades": 0,
+    "errors": 0
+  }
+}

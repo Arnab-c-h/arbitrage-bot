@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python tests/test_fees.py)",
+      "Bash(python tests/test_execution.py)",
+      "Bash(python tests/test_strategy.py)",
+      "Bash(python run_zenom.py --iterations 50 --start 2024-01-01 --end 2024-12-31 --seed 42)",
+      "Bash(python run_zenom.py --iterations 200 --start 2023-01-01 --end 2025-12-31 --seed 7 --relaxed)",
+      "Bash(python -c \":*)",
+      "Bash(python run_zenom.py --iterations 50 --start 2024-01-01 --end 2025-06-30 --seed 123 --slippage 0.0001 --relaxed)",
+      "Bash(find /f/Projects/Intern Assignments/CountryBean/arbitrage -type f -name \"*.py\" -exec wc -c {} +)",
+      "Bash(sort -k2)",
+      "Bash(find /f/Projects/Intern Assignments/CountryBean/arbitrage/archive -type f -name \"*.csv\" -exec du -h {} +)"
+    ]
+  }
+}
